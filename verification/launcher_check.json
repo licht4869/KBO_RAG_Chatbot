@@ -1,0 +1,9 @@
+{
+  "launcher": "start_chatbot.bat",
+  "url": "http://127.0.0.1:8502",
+  "health_status": 200,
+  "health_body": "ok",
+  "page_status": 200,
+  "occupied_default_port_fallback": true,
+  "api_calls": false
+}

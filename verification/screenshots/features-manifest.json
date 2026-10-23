@@ -1,0 +1,252 @@
+{
+  "recorded_at": "2026-10-22T16:24:24.790034+09:00",
+  "method": "Real Streamlit app, headless Chrome through CDP. Native DOM input/click, browser screenshots. No mocked responses, injected content/styles, or image edits.",
+  "url": "http://127.0.0.1:8768",
+  "browser": "Chrome/155.0.8059.85",
+  "mode": "GMS API mode, bundled dataset, existing Chroma index. Built-in local summaries may be used; filtered single-player comparisons deliberately use Python summaries.",
+  "settings": {
+    "model": "gpt-5.4-nano",
+    "embedding_model": "text-embedding-3-small",
+    "top_k": 5
+  },
+  "screenshots": [
+    {
+      "file": "15-comparison-graphs.png",
+      "question": "류현진과 문동주 중에서 누가 더 2026년 시즌에 뛰어나?",
+      "minimums": {
+        "min_innings": 0,
+        "min_pa": 0
+      },
+      "result_player_ids": [
+        "76715",
+        "52701"
+      ],
+      "observed": "Two pitchers, independent ERA/WHIP/SO9/IP charts.",
+      "pixels": [
+        1600,
+        1600
+      ],
+      "captured_at": "2026-10-22T16:17:04.082135+09:00",
+      "sha256": "8a72b963f70f85e408507b7882a6f40c9fe1eb696af549d46b39cd24d1775b28",
+      "visually_reviewed": true
+    },
+    {
+      "file": "16-minimum-innings.png",
+      "question": "류현진과 문동주의 2026년 성적을 비교해 줘",
+      "minimums": {
+        "min_innings": 100,
+        "min_pa": 0
+      },
+      "result_player_ids": [
+        "76715"
+      ],
+      "observed": "Moon excluded, one-player comparison notice, local deterministic summary, table/sources/graphs retained.",
+      "pixels": [
+        1600,
+        1600
+      ],
+      "captured_at": "2026-10-22T16:18:47.452864+09:00",
+      "sha256": "1ef675acefa4f9591d4d77f76479e1b5efdfd79d7c3368450544c476b6b1b5e1",
+      "visually_reviewed": true
+    },
+    {
+      "file": "17-minimum-pa.png",
+      "question": "김도영과 구자욱의 2026년 타격 성적을 비교해 줘",
+      "minimums": {
+        "min_innings": 0,
+        "min_pa": 500
+      },
+      "result_player_ids": [
+        "52605"
+      ],
+      "observed": "Gu excluded at PA497; Kim PA593; AVG/OPS/HR/PA charts and one-player notice.",
+      "pixels": [
+        1600,
+        1600
+      ],
+      "captured_at": "2026-10-22T16:19:47.797820+09:00",
+      "sha256": "e79eab509fa568c25782e48777dbf3a4c5f9013b876107c82e0199f077319621",
+      "visually_reviewed": true
+    },
+    {
+      "file": "18-identity-options.png",
+      "question": "양현종의 2026년 성적을 알려줘",
+      "minimums": {
+        "min_innings": 0,
+        "min_pa": 0
+      },
+      "result_player_ids": [],
+      "observed": "Real candidate buttons: 2006 Kiwoom ID55370 and 1988 KIA ID77637; no guessed answer.",
+      "pixels": [
+        1600,
+        1100
+      ],
+      "captured_at": "2026-10-22T16:22:20.073886+09:00",
+      "sha256": "7c5b4d000fdc624d8231783de765b059b8fc9b28663ca70c13de5b5873b54c3b",
+      "visually_reviewed": true
+    },
+    {
+      "file": "19-identity-answer.png",
+      "question": "양현종의 2026년 성적을 알려줘",
+      "minimums": {
+        "min_innings": 0,
+        "min_pa": 0
+      },
+      "result_player_ids": [
+        "77637"
+      ],
+      "observed": "Clicked ID77637; original question remains once, selected identity caption, resulting player answer and citation.",
+      "pixels": [
+        1600,
+        1100
+      ],
+      "captured_at": "2026-10-22T16:21:51.860823+09:00",
+      "sha256": "1bc3c91a226f84ffd96d6e8844747c0f5e15e632da45e6249248b863188abd59",
+      "visually_reviewed": true
+    }
+  ],
+  "snapshot_records_checked": [
+    {
+      "id": "76715",
+      "name": "류현진",
+      "birth_date": "1987-03-25",
+      "teams": [
+        {
+          "team_id": "HH",
+          "team_name": "한화 이글스"
+        }
+      ],
+      "role": "pitcher",
+      "stats": {
+        "IP": 134.66666666666666,
+        "IP_display": "134.2",
+        "PA": null,
+        "ERA": 3.88,
+        "WHIP": 1.16,
+        "OPS": null
+      }
+    },
+    {
+      "id": "52701",
+      "name": "문동주",
+      "birth_date": "2003-12-23",
+      "teams": [
+        {
+          "team_id": "HH",
+          "team_name": "한화 이글스"
+        }
+      ],
+      "role": "pitcher",
+      "stats": {
+        "IP": 24.333333333333332,
+        "IP_display": "24.1",
+        "PA": null,
+        "ERA": 5.18,
+        "WHIP": 1.56,
+        "OPS": null
+      }
+    },
+    {
+      "id": "52605",
+      "name": "김도영",
+      "birth_date": "2003-10-02",
+      "teams": [
+        {
+          "team_id": "HT",
+          "team_name": "KIA 타이거즈"
+        }
+      ],
+      "role": "batter",
+      "stats": {
+        "IP": null,
+        "IP_display": null,
+        "PA": 593,
+        "ERA": null,
+        "WHIP": null,
+        "OPS": 1.06
+      }
+    },
+    {
+      "id": "62404",
+      "name": "구자욱",
+      "birth_date": "1993-02-12",
+      "teams": [
+        {
+          "team_id": "SS",
+          "team_name": "삼성 라이온즈"
+        }
+      ],
+      "role": "batter",
+      "stats": {
+        "IP": null,
+        "IP_display": null,
+        "PA": 497,
+        "ERA": null,
+        "WHIP": null,
+        "OPS": 1.039
+      }
+    },
+    {
+      "id": "55370",
+      "name": "양현종",
+      "birth_date": "2006-08-15",
+      "teams": [
+        {
+          "team_id": "WO",
+          "team_name": "키움 히어로즈"
+        }
+      ],
+      "role": "batter",
+      "stats": {
+        "IP": null,
+        "IP_display": null,
+        "PA": 46,
+        "ERA": null,
+        "WHIP": null,
+        "OPS": 0.636
+      }
+    },
+    {
+      "id": "77637",
+      "name": "양현종",
+      "birth_date": "1988-03-01",
+      "teams": [
+        {
+          "team_id": "HT",
+          "team_name": "KIA 타이거즈"
+        }
+      ],
+      "role": "pitcher",
+      "stats": {
+        "IP": 124.66666666666667,
+        "IP_display": "124.2",
+        "PA": null,
+        "ERA": 4.19,
+        "WHIP": 1.44,
+        "OPS": null
+      }
+    }
+  ],
+  "source_hashes_at_completion": {
+    "app.py": "9218709d21228f49820ee416366ccbbebe0098276558eee4b538fdf152546349",
+    "kbo_comparison.py": "fbe85d143aeab59baf2cf8fe6699f2034ab5342b5dc977b02abd4ff302126a0b",
+    "kbo_rag.py": "5817cbc1605dec7125209c99a459b6485f8d9dc4c00779aaf645d102f1979abb",
+    "kbo_query.py": "e80a1e5857e642feab67c749a5728ce52ef96bdca47e7eda9958a49c9198fdbf",
+    "kbo_jobs.py": "6b6316e0ef20a7e14c6eaeca0b04d64b1b680db2810515f8bda687f8d1f3d4a6",
+    "kbo_guide.py": "a31d1bb8c5bf6c6e18c1f1219194d93f79dfaf88d59943b133128bbbe3a743b2"
+  },
+  "notes": [
+    "Screenshots were captured while implementing the feature. Source hashes are the final checked revision, not a claim that each screenshot was taken with identical source bytes.",
+    "Final retrieval optimization skips external-context selection for filtered single-player comparisons; the visible result is unchanged.",
+    "The initial sandboxed app could not connect to the API. The recorded screenshots use a separate network-enabled localhost-only server.",
+    "An initial real comparison query returned ValidationError. A separate direct RAG run and other browser questions completed; its root cause remains unconfirmed.",
+    "Chart data and filtering are Python calculations, not LLM outputs. API mode does not prove that every paragraph was LLM-generated.",
+    "No new full embedding/index build, live season update, or response-time benchmark was performed."
+  ],
+  "capture_sessions_closed": true,
+  "closed_ports": {
+    "8767": true,
+    "8768": true,
+    "9224": true
+  }
+}

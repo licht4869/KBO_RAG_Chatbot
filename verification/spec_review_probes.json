@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-22",
+  "scope": "read-only review; mocks are not live API evidence",
+  "probes": {
+    "F2009_history": {
+      "kind": "actual Streamlit AppTest, offline mode",
+      "messages_for_A_initial": 2,
+      "messages_visible_immediately_after_switch_to_B": 2,
+      "messages_visible_after_B_chat_and_return_to_A": 4,
+      "history_rooms_implemented": false,
+      "ui_exceptions": 0
+    },
+    "F2004_direct_document": {
+      "kind": "mock LLM rejecting all candidates",
+      "direct_document_id": "kbo_profile_76715",
+      "selected_count": 0,
+      "excluded": [
+        {
+          "id": "kbo_profile_76715",
+          "reason": "질문 관련성 선별 제외"
+        }
+      ]
+    },
+    "F2006_chunk_flow": {
+      "kind": "synthetic isolated index and external document; original players read-only",
+      "vector_hits": {
+        "queries": [],
+        "excluded": [],
+        "metadata_vector_hits": 1,
+        "external_vector_hits": 1
+      },
+      "retrieved_chunk_reaches_answer": false,
+      "unretrieved_full_text_reaches_answer": true,
+      "stored_metadata_used_in_sources": false
+    },
+    "F2011_unrepresentable_condition": {
+      "kind": "mock query parser outputs throws=L; schema silently drops field",
+      "requested_throws": "L",
+      "plan_retains_throws": false,
+      "result_rows": 20,
+      "right_handed_rows": 13
+    },
+    "F2011_search_followup": {
+      "kind": "actual offline query/graph with original snapshot",
+      "search_result_rows": 1,
+      "search_context_player_ids": [],
+      "followup_rows": 0,
+      "followup_answer": "데이터셋에서 질문에 답할 근거를 확인하지 못했습니다. 선수 이름·구단·조건을 구체적으로 알려 주세요."
+    },
+    "NF2002_expired_cache": {
+      "kind": "mock HTTP; existing cache is 25 hours old",
+      "network_calls": 1
+    }
+  }
+}

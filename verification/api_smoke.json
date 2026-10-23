@@ -1,0 +1,1 @@
+{"checks": {"chat": {"reason": "GMS_KEY/OPENAI_API_KEY 미설정", "status": "not_run"}, "embedding": {"reason": "GMS_KEY/OPENAI_API_KEY 미설정", "status": "not_run"}}, "embedding_model": "text-embedding-3-small", "model": "gpt-5.4-nano"}

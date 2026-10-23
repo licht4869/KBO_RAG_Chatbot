@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+  <title id="title">KBO 챗봇 사용 흐름 예시</title>
+  <desc id="desc">선수를 선택하고 질문을 입력한 뒤 문단 답변과 접힌 근거를 확인하는 설명용 화면입니다.</desc>
+  <style>
+    text { font-family: 'Malgun Gothic','Noto Sans KR',sans-serif; fill: #334155; }
+    .navy { fill: #002561; } .white { fill: #FFFFFF; } .muted { fill: #52627A; }
+    .bold { font-weight: 700; }
+  </style>
+  <rect width="1000" height="550" rx="18" fill="#F8F9FA"/>
+  <text x="28" y="39" font-size="21" class="navy bold">선택 → 질문 → 답변과 근거 확인</text>
+  <text x="28" y="66" font-size="15" class="muted">설명용 예시 화면 · 실제 답변은 수집된 자료와 질문에 따라 달라집니다.</text>
+  <rect x="24" y="86" width="220" height="435" rx="14" fill="#FFFFFF" stroke="#D8E1EE"/>
+  <circle cx="49" cy="117" r="13" fill="#ED1C24"/><text x="45" y="122" font-size="16" class="white bold">1</text>
+  <text x="72" y="123" font-size="18" class="navy bold">선수 선택</text>
+  <text x="42" y="161" font-size="14">선택하거나 이름을 질문에 입력합니다.</text>
+  <rect x="40" y="180" width="187" height="55" rx="8" fill="#E7EDF6"/>
+  <text x="54" y="204" font-size="16" class="navy">류현진 · 문동주</text>
+  <text x="54" y="223" font-size="13" class="muted">여러 선수 비교도 가능합니다.</text>
+  <rect x="40" y="252" width="187" height="36" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="101" y="275" font-size="15">대화 지우기</text>
+  <rect x="40" y="309" width="187" height="37" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="65" y="333" font-size="15">데이터 및 실행 설정</text>
+  <rect x="40" y="362" width="187" height="40" rx="8" fill="#E7EDF6" stroke="#002561"/>
+  <text x="76" y="387" font-size="15" class="navy bold">챗봇 사용 가이드</text>
+  <text x="42" y="450" font-size="15" class="muted">규칙이나 조건 검색은</text>
+  <text x="42" y="471" font-size="14" class="muted">선수를 고르지 않아도 됩니다.</text>
+  <rect x="266" y="86" width="710" height="68" rx="13" fill="#002561"/>
+  <text x="288" y="114" font-size="20" class="white bold">KBO AI Chatbot</text>
+  <text x="288" y="138" font-size="15" fill="#D8E4F5">기록으로 비교하고, 근거로 답합니다.</text>
+  <rect x="266" y="170" width="710" height="69" rx="12" fill="#002561"/>
+  <circle cx="289" cy="196" r="12" fill="#ED1C24"/><text x="285" y="201" font-size="15" class="white bold">2</text>
+  <text x="310" y="201" font-size="14" fill="#D8E4F5">나의 질문</text>
+  <text x="288" y="225" font-size="17" class="white">류현진과 문동주의 2026년 성적을 비교해 줘.</text>
+  <rect x="266" y="255" width="710" height="210" rx="13" fill="#FFFFFF" stroke="#D8E1EE"/>
+  <circle cx="289" cy="284" r="12" fill="#ED1C24"/><text x="285" y="289" font-size="15" class="white bold">3</text>
+  <text x="310" y="290" font-size="17" class="navy bold">문단으로 답변을 읽고, 각주에서 출처를 확인합니다.</text>
+  <text x="288" y="325" font-size="16">핵심 지표와 투구량을 함께 비교해 설명합니다.<tspan baseline-shift="super" font-size="12">1) 2)</tspan></text>
+  <text x="288" y="350" font-size="15" class="muted">표본과 역할 차이도 함께 고려해야 합니다.</text>
+  <rect x="286" y="369" width="670" height="34" rx="7" fill="#E7EDF6"/>
+  <text x="300" y="391" font-size="15" class="navy">› 비교·검색 기록 자세히 보기</text>
+  <rect x="286" y="414" width="670" height="34" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="300" y="436" font-size="15" class="navy">› 선수 기록<tspan baseline-shift="super" font-size="11">1)</tspan> — 누르면 자연어 설명과 원문 링크가 열립니다.</text>
+  <rect x="266" y="482" width="710" height="39" rx="10" fill="#E7EDF6"/>
+  <text x="285" y="507" font-size="15" class="muted">선수 성적, 비교, 야구 규칙에 대해 질문해 주세요.</text>
+</svg>

@@ -1,0 +1,27 @@
+# -*- coding: utf-8 -*-
+# 2회차 라이브 실습(Streamlit) 의존성 — 요구사항정의서 고정 버전 기준
+#
+#     pip install -r requirements.txt
+#
+# 기존 실습 의존성을 유지하고 KBO 프로젝트 의존성을 추가한다.
+
+# 1~7단계 (Streamlit)
+streamlit==1.62.0
+altair==6.3.0               # 지표별 비교 그래프
+
+# 0단계 · 5단계부터 — LLM 호출
+langchain-openai==1.4.3
+langchain-core==1.6.0        # 프로젝트 requirements와 같은 버전으로 고정 (오후에 다시 설치할 때 버전이 바뀌지 않게)
+python-dotenv==1.2.3
+
+# 8단계 — 위키백과 API 샘플
+requests==2.34.2
+
+# KBO RAG (설치 후 requirements.lock.txt에 실제 검증 버전을 기록)
+langchain>=1.2,<2
+langgraph>=1.0,<2
+langsmith>=0.4,<1
+langchain-chroma>=1.0,<2
+langchain-text-splitters>=1.0,<2
+pypdf>=6,<7
+pytest>=8,<10
